@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Business Assistant</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#0b1020;
+color:white;
+}
+header{
+text-align:center;
+padding:28px 15px;
+background:#151d35;
+}
+h1{color:#67e8f9}
+main{
+max-width:600px;
+margin:40px auto;
+padding:20px;
+}
+.card{
+background:#17213a;
+padding:25px;
+border-radius:18px;
+text-align:center;
+}
+textarea{
+width:100%;
+height:120px;
+padding:14px;
+margin-top:15px;
+border-radius:10px;
+background:#0b1020;
+color:white;
+font-size:16px;
+}
+button{
+width:100%;
+padding:15px;
+margin-top:15px;
+border:0;
+border-radius:10px;
+background:#06b6d4;
+font-size:17px;
+font-weight:bold;
+}
+#answer{
+margin-top:20px;
+padding:15px;
+background:#263653;
+border-radius:10px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>AI Business Assistant</h1>
+<p>Your Smart Business Partner</p>
+</header>
+<main>
+<div class="card">
+<h2>স্বাগতম!</h2>
+<p>আপনার ব্যবসার কাজে আমি সাহায্য করতে প্রস্তুত।</p>
+<textarea id="question" placeholder="আপনার প্রশ্ন লিখুন..."></textarea>
+<button onclick="askAI()">Send Message</button>
+<div id="answer">আপনার উত্তর এখানে দেখা যাবে।</div>
+</div>
+</main>
+<script>
+function askAI(){
+const q=document.getElementById("question").value.trim();
+const a=document.getElementById("answer");
+if(!q){
+a.innerText="দয়া করে প্রশ্ন লিখুন।";
+return;
+}
+a.innerText="আপনার প্রশ্ন: "+q+
+"\n\nএটি আমাদের প্রাথমিক ডেমো। প্রকৃত AI এখনো সংযুক্ত করা হয়নি।";
+}
+</script>
+</body>
+</html>
